@@ -1,0 +1,61 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "src/assets/fonts/RedHatDisplayBlack.ttf",
+      "sha1": "12288367e71738d717e07a9e893d61f95275847a"
+    },
+    {
+      "path": "src/assets/fonts/RedHatDisplayBlackItalic.ttf",
+      "sha1": "5e7f99d12807f9b9cf3eed37f2644eef27ddf004"
+    },
+    {
+      "path": "src/assets/fonts/RedHatDisplayBold.ttf",
+      "sha1": "ee2840aba1ce4aba9ce6d17ebc061e3b2e3e85af"
+    },
+    {
+      "path": "src/assets/fonts/RedHatDisplayBoldItalic.ttf",
+      "sha1": "4def30aba974909ce877f3edc3bd02a0d818eac9"
+    },
+    {
+      "path": "src/assets/fonts/RedHatDisplayExtraBold.ttf",
+      "sha1": "18422726398a748f7745ce9c60d72b0cdd4c66b5"
+    },
+    {
+      "path": "src/assets/fonts/RedHatDisplayExtraBoldItalic.ttf",
+      "sha1": "e3333f2afe493b5abc7476526e52ceb917b0edac"
+    },
+    {
+      "path": "src/assets/fonts/RedHatDisplayItalic.ttf",
+      "sha1": "c1c84250ddf358128a0cf1d0b81fad1d60722a36"
+    },
+    {
+      "path": "src/assets/fonts/RedHatDisplayLight.ttf",
+      "sha1": "083dac2096017a495c75dda09d261d40658d2bf9"
+    },
+    {
+      "path": "src/assets/fonts/RedHatDisplayLightItalic.ttf",
+      "sha1": "a13ae03fdd549fa908f1ff99b249cbadddf1adae"
+    },
+    {
+      "path": "src/assets/fonts/RedHatDisplayMedium.ttf",
+      "sha1": "95789df2bed1bbee3b1fe7bbb1292421475de841"
+    },
+    {
+      "path": "src/assets/fonts/RedHatDisplayMediumItalic.ttf",
+      "sha1": "ac6355387fb02bbe64b2ab6ad390f65ccad0dc20"
+    },
+    {
+      "path": "src/assets/fonts/RedHatDisplayRegular.ttf",
+      "sha1": "62eb31c0a702457d169f576fa2fd89a099c2d70e"
+    },
+    {
+      "path": "src/assets/fonts/RedHatDisplaySemiBold.ttf",
+      "sha1": "1090a332c1e836481bec3bedd8fb2dad04ec0c2a"
+    },
+    {
+      "path": "src/assets/fonts/RedHatDisplaySemiBoldItalic.ttf",
+      "sha1": "a4819b5ce44483ecd3bbd248390fdce03bde2cd4"
+    }
+  ]
+}

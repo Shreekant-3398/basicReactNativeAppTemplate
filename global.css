@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Brand Colors */
+:root {
+  --brand-green: 0 184 148; /* #00b894 */
+  --brand-blue: 0 123 255; /* #007bff */
+  --btn-primary: 0 71 189; /* #0047bd */
+  --btn-secondary: 255 255 255 / 0; /* transparent */
+  --btn-primary-disabled: 189 189 189; /* #bdbdbd */
+  --btn-disabled: 125 125 125; /* #7d7d7d */
+
+  /* Light Theme */
+  --color-app-background: 255 255 255; /* $light-bg (#ffffff) */
+  --color-foreground: 0 0 0; /* $light-text (#000000) */
+  --color-form-text: 0 71 189; /* $light-form-text (#0047bd) */
+}
+
+/* Dark Theme */
+.dark {
+  --color-app-background: 0 0 0; /* $dark-bg (#000000) */
+  --color-foreground: 255 255 255; /* $dark-text (#ffffff) */
+  --color-form-text: 58 215 126; /* $dark-form-text (#3ad77e) */
+
+  /* Keep brand colors consistent */
+  --brand-green: 0 184 148; /* #00b894 */
+  --brand-blue: 0 123 255; /* #007bff */
+  --btn-primary: 0 71 189; /* #0047bd */
+  --btn-secondary: 255 255 255 / 0; /* transparent */
+  --btn-primary-disabled: 189 189 189; /* #bdbdbd */
+  --btn-disabled: 125 125 125; /* #7d7d7d */
+}
